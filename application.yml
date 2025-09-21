@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: next-c02
+  labels: 
+    app: next-c02
+spec: 
+  containers:
+    - name: next-app-c02
+      image: gigax01/next-gitops-app:38d0d7c6751c1cfa57703039a6867f8f46aaeaef
+      ports: 
+      - containerPort: 80
